@@ -1,0 +1,18 @@
+{
+  "name": "forked",
+  "owner": {
+    "name": "Forked"
+  },
+  "metadata": {
+    "description": "Forked's Claude plugin: plan dinners and keep recipes with your own Forked sign-in."
+  },
+  "plugins": [
+    {
+      "name": "forked",
+      "source": "./",
+      "description": "Connects Claude to Forked as you: plan the week, bring recipes in from other apps, save and fork recipes, cook along and rate, keep the grocery lists. Claude signs in with your Forked account and can only do what your role in the household allows.",
+      "version": "1.3.0",
+      "category": "productivity"
+    }
+  ]
+}

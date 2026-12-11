@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "forked": {
+      "type": "http",
+      "url": "https://forked.eat/mcp"
+    }
+  }
+}

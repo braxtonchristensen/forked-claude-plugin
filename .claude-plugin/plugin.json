@@ -1,0 +1,21 @@
+{
+  "name": "forked",
+  "displayName": "Forked",
+  "version": "1.3.0",
+  "description": "Connects Claude to Forked as you: plan the week, bring recipes in from other apps, save and fork recipes, cook along and rate, keep the grocery lists. Claude signs in with your Forked account and can only do what your role in the household allows.",
+  "author": {
+    "name": "Forked"
+  },
+  "homepage": "https://forked.eat",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://forked.eat/with-claude",
+  "privacyPolicyUrl": "https://forked.eat/privacy",
+  "termsOfServiceUrl": "https://forked.eat/terms",
+  "license": "MIT",
+  "keywords": [
+    "recipes",
+    "meal planning",
+    "groceries",
+    "mcp"
+  ]
+}

@@ -1,0 +1,41 @@
+---
+name: plan-the-week
+description: Use when the person asks to plan this week's dinners, fill the week, redo the plan, swap a night, or decide what's for dinner in Forked.
+---
+
+# Plan the week in Forked
+
+Forked plans the next seven nights around the household's shopping trips.
+Each trip buys for the dinners it covers, and its list stays open through
+its shopping day.
+
+1. Call `forked_household` for who eats here, each person's avoid list and
+   diet branches, and `forked_week` for what's already on each night.
+2. Call `forked_lists` to see each list's shopping days (`trips`). A night
+   whose trip is already done stays as it is; anything added there is
+   bought on the next trip.
+3. Fill open nights with `forked_plan_week`. It keeps nights someone already
+   accepted and leaves leftovers nights empty. Use `shuffle` for a different
+   draw when the person doesn't like the first one.
+4. Explain picks from `forked_recipes` with `suggest: true`: its stars and
+   reasons come from the family's own cooks, so quote them rather than
+   inventing reasons. A pick that uses something already on the list and not
+   used by another dinner says so (`spareItems`); prefer those when choosing
+   between close picks.
+5. When the person names a dish, put it on a night with `forked_add_to_plan`
+   (a public recipe from another household is forked into the family's
+   cookbook and the fork is planned; one forked before is reused). Use `replace` only when they asked to
+   take that night. When they say how many it's for ("double it", "for 10"),
+   pass `servings` or `scale`; to change a dinner already planned, use
+   `forked_plan_servings`.
+6. Record what someone in the household said about a suggestion with
+   `forked_decide` (`accepted`, `rejected`, or `removed` to take it off the
+   plan). Never accept, reject or remove on your own judgment.
+7. Finish with the week in a short list, one night per line, and anything
+   that still needs a choice before the next shopping trip.
+
+Respect diet needs: if someone avoids an ingredient and the dinner has no
+branch for them, say so and offer to make one (`forked_recipe_fork` with
+`branch` and `free_of`, see the fork-a-recipe skill) or pick another dish.
+
+Ask before planning over a night someone already accepted.
