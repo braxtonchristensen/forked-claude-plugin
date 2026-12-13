@@ -27,7 +27,10 @@ its shopping day.
    cookbook and the fork is planned; one forked before is reused). Use `replace` only when they asked to
    take that night. When they say how many it's for ("double it", "for 10"),
    pass `servings` or `scale`; to change a dinner already planned, use
-   `forked_plan_servings`.
+   `forked_plan_servings`. Planning is the time to ask about or suggest
+   making more or less of a dinner; set it only when someone says so. Never
+   change a recipe's own amounts or how much of a part it takes: recipes
+   stay as written.
 6. Record what someone in the household said about a suggestion with
    `forked_decide` (`accepted`, `rejected`, or `removed` to take it off the
    plan). Never accept, reject or remove on your own judgment.
