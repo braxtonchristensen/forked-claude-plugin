@@ -25,11 +25,12 @@ the grocery list.
 ## What the server's tools can do
 
 Forked's server has 29 tools: 27 for families, and 2 more that only the
-people who run Forked get. Ten only read. The rest change only your own
-household's records in Forked, and only as far as your role there allows:
-no tool can edit or delete another family's recipes, cookbooks, plans or
-lists. Tools that delete or replace something are marked destructive, so
-Claude can ask you first. In plain words, the server's tools can:
+people who run Forked get. Ten only read. The family tools change only
+your own household's records in Forked, and only as far as your role
+there allows: no tool can edit or delete another family's recipes,
+cookbooks, plans or lists. Every tool that can delete, remove or replace
+something the family chose is marked destructive, so Claude can ask
+you first. In plain words, the server's tools can:
 
 - **Delete:**
   - `forked_recipe_delete` deletes a recipe for good, with its versions,
@@ -49,6 +50,8 @@ Claude can ask you first. In plain words, the server's tools can:
 - **Replace or hide:**
   - `forked_plan_week` replaces the week's earlier suggestions (dinners the
     family chose stay).
+  - `forked_add_to_plan` with `replace` puts a recipe on a night in place
+    of the dinner that was there.
   - `forked_list_save` replaces a list's weekly shopping trips.
   - `forked_recipe_update` replaces a recipe's list of small diet tweaks,
     and can archive a recipe, which hides it from everyone else.
@@ -64,7 +67,8 @@ Claude can ask you first. In plain words, the server's tools can:
   an owner or adult can set anyone's. `forked_settings` sets how many
   leftovers nights a week keeps.
 - **Only for the people who run Forked:** `forked_reports` and
-  `forked_report_update` read problem reports and change their status.
+  `forked_report_update` read the problem reports people send in and
+  change their status and note.
 
 What no tool does: no tool sends email, texts or messages to anyone, posts
 anywhere outside Forked, pays or buys anything, or adds or removes
