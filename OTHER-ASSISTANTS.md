@@ -28,6 +28,51 @@ format, so any assistant that reads it can use it, ChatGPT included.
   - `tidy-the-cookbook`: cookbooks, sharing, archiving and deleting
     recipes, with a check before anything is lost.
 
+## What the server's tools can do
+
+Forked's server has 29 tools: 27 for families, and 2 more that only the
+people who run Forked get. Ten only read. The rest change things in your
+Forked household, and only as far as your role there allows. Tools that
+delete or replace something are marked destructive, so your assistant can ask
+you first. In plain words, the server's tools can:
+
+- **Delete:**
+  - `forked_recipe_delete` deletes a recipe for good, with its versions,
+    cooks, stars, photo, upcoming plan nights and diet forks. Without
+    `confirm` it only shows what it would delete; `undo` brings a recipe
+    back within 10 minutes.
+  - `forked_cookbook_save` can delete a cookbook (its recipes move to
+    another cookbook or are archived).
+  - `forked_list_save` can delete a grocery list other than the dinner list.
+  - `forked_grocery_item` can remove an item from a shopping trip's list.
+  - `forked_decide` can reject or remove a planned dinner, which takes the
+    unticked groceries only it needed off the list.
+  - `forked_cook_end` drops a cook in progress without recording it.
+- **Replace or hide:**
+  - `forked_plan_week` replaces the week's earlier suggestions (dinners the
+    family chose stay).
+  - `forked_list_save` replaces a list's weekly shopping trips.
+  - `forked_recipe_update` replaces a recipe's list of small diet tweaks,
+    and can archive a recipe, which hides it from everyone else.
+- **Publish and change who can see things:**
+  - `forked_recipe_save`, `forked_recipe_fork` and `forked_cookbook_save`
+    make recipes and cookbooks public by default, so any Forked family can
+    see and fork them. A recipe copied from someone else's page or book
+    starts private.
+  - `forked_recipe_update` switches a recipe between public and private,
+    and `forked_cookbook_save` does the same for a cookbook.
+- **Change people's settings:** `forked_member` sets a member's food needs,
+  whether they're picky and how much their stars count. You set your own;
+  an owner or adult can set anyone's. `forked_settings` sets how many
+  leftovers nights a week keeps.
+- **Only for the people who run Forked:** `forked_reports` and
+  `forked_report_update` read problem reports and change their status.
+
+What no tool does: no tool sends email, texts or messages to anyone, posts
+anywhere outside Forked, pays or buys anything, or adds or removes
+household members or changes anyone's role or sign-in. Every tool works
+only inside Forked.
+
 ## Connect it
 
 - **Any assistant that takes a remote connector:** add `https://forked.eat/mcp`.

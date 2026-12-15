@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "forked",
-  "description": "Connects your AI assistant to Forked as you: plan the week, bring recipes in from other apps, save and fork recipes, cook along and rate, keep the grocery lists. It signs in with your Forked account and can only do what your role in the family allows.",
+  "description": "Plan the week's dinners, keep and fork recipes, and run the grocery lists in Forked, signed in as you.",
   "author": {
     "name": "Forked",
     "url": "https://forked.eat"
@@ -15,5 +15,5 @@
     "cooking",
     "family"
   ],
-  "version": "1.4.0"
+  "version": "1.4.1"
 }

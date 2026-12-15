@@ -10,8 +10,8 @@
     {
       "name": "forked",
       "source": "./",
-      "description": "Connects Claude to Forked as you: plan the week, bring recipes in from other apps, save and fork recipes, cook along and rate, keep the grocery lists. Claude signs in with your Forked account and can only do what your role in the household allows.",
-      "version": "1.4.0",
+      "description": "Plan the week's dinners, keep and fork recipes, and run the grocery lists in Forked, signed in as you.",
+      "version": "1.4.1",
       "category": "productivity"
     }
   ]
