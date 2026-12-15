@@ -30,10 +30,10 @@ format, so any assistant that reads it can use it, ChatGPT included.
 
 ## What the server's tools can do
 
-Forked's server has 31 tools: 27 for families, and 4 more that only the
-people who run Forked get. Eleven only read. The family tools change only
-your own household's records in Forked, and only as far as your role
-there allows: no tool can edit or delete another family's recipes,
+Forked's server has 27 tools, all of them for families. Nine only read.
+Every account gets the same tools: none is kept for Forked's own staff.
+The tools change only your own household's records in Forked, and only as
+far as your role there allows: no tool can edit or delete another family's recipes,
 cookbooks, plans or lists. Every tool that can delete, remove or replace
 something the family chose is marked destructive, so your assistant can ask
 you first. In plain words, the server's tools can:
@@ -74,11 +74,6 @@ you first. In plain words, the server's tools can:
   whether they're picky and how much their stars count. You set your own;
   an owner or adult can set anyone's. `forked_settings` sets how many
   leftovers nights a week keeps.
-- **Only for the people who run Forked:** `forked_reports` and
-  `forked_report_update` read the problem reports people send in and
-  change their status and note. `forked_holds` lists recipes the safety
-  check keeps private (words that read like instructions to an AI), and
-  `forked_hold_clear` lifts a hold that was a mistake.
 
 What no tool does: no tool sends email, texts or messages to anyone, posts
 anywhere outside Forked, pays or buys anything, or adds or removes
