@@ -83,8 +83,11 @@ Open Forked, go to **Connect Claude** and follow the steps for your Claude:
   `claude plugin install forked@forked`.
 - **Claude Desktop (Cowork):** download `forked.plugin` from the Connect page
   and drop it into a Cowork chat to install it.
-- **Claude.ai:** add Forked as a custom connector with the URL on the Connect
-  page, and upload the skills from the same page if you want them.
+- **Claude.ai and the Claude apps:** Forked is in Claude's connector
+  directory. Open **Customize**, then **Connectors**, find Forked and choose
+  **Connect**. Don't see it yet? Add a custom connector with
+  `https://forked.eat/mcp`. Upload the skills from the Connect page if you
+  want them.
 
 You can turn a connection off any time on the Connect page.
 
