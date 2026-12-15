@@ -31,16 +31,20 @@ format, so any assistant that reads it can use it, ChatGPT included.
 ## What the server's tools can do
 
 Forked's server has 29 tools: 27 for families, and 2 more that only the
-people who run Forked get. Ten only read. The rest change things in your
-Forked household, and only as far as your role there allows. Tools that
-delete or replace something are marked destructive, so your assistant can ask
-you first. In plain words, the server's tools can:
+people who run Forked get. Ten only read. The rest change only your own
+household's records in Forked, and only as far as your role there allows:
+no tool can edit or delete another family's recipes, cookbooks, plans or
+lists. Tools that delete or replace something are marked destructive, so
+your assistant can ask you first. In plain words, the server's tools can:
 
 - **Delete:**
   - `forked_recipe_delete` deletes a recipe for good, with its versions,
     cooks, stars, photo, upcoming plan nights and diet forks. Without
     `confirm` it only shows what it would delete; `undo` brings a recipe
     back within 10 minutes.
+    If you had shared that recipe publicly, it also leaves the cookbooks of
+    other families who saved it, and their recipes that use it lose that
+    part. Families who forked it keep their own copy.
   - `forked_cookbook_save` can delete a cookbook (its recipes move to
     another cookbook or are archived).
   - `forked_list_save` can delete a grocery list other than the dinner list.
