@@ -56,7 +56,7 @@ Save one recipe at a time with `forked_recipe_save`, in the cookbook chosen:
   Mealie, Tandoor and many others export schema.org JSON-LD; others export
   CSV or text. Unpack and read it with your own tools, then map each
   recipe's fields. Photos stay behind: Forked doesn't take image files
-  from Claude.
+  through the connector.
 - **Links.** Read the page with your own web tools and send its Recipe
   JSON-LD with `url` set. Forked drops a site's image links on purpose.
 - **Photos of cards or book pages.** Transcribe exactly, ask about anything

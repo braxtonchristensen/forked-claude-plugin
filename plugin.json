@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "forked",
+  "description": "Connects your AI assistant to Forked as you: plan the week, bring recipes in from other apps, save and fork recipes, cook along and rate, keep the grocery lists. It signs in with your Forked account and can only do what your role in the family allows.",
+  "author": {
+    "name": "Forked",
+    "url": "https://forked.eat"
+  },
+  "homepage": "https://forked.eat",
+  "license": "MIT",
+  "keywords": [
+    "recipes",
+    "meal planning",
+    "groceries",
+    "cooking",
+    "family"
+  ],
+  "version": "1.4.0"
+}
