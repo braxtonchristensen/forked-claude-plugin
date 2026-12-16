@@ -17,7 +17,8 @@ plan, cook, rate and fork.
    links) and roughly how many. Read the whole batch first and list the
    recipe names back to the person.
 3. Check for ones Forked already has: `forked_recipes` for the family's
-   own, `forked_search` for a name you aren't sure of. Skip duplicates
+   own (a page at a time: follow `next` until there's none),
+   `forked_search` for a name you aren't sure of. Skip duplicates
    unless the person wants a second copy; a changed copy of one they have
    is a new version (`forked_recipe_commit`), not a new recipe.
 4. Ask two things once, for the whole batch:

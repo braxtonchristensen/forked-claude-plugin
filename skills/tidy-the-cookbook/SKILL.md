@@ -12,8 +12,10 @@ cards). Every recipe lives in one. Only an owner or adult changes them.
 
 - `forked_cookbooks`: each cookbook, how many recipes it holds, and
   whether it's private.
-- `forked_recipes`: every recipe with its cookbook and whether other
-  families can see it (`shared`). `archived: true` lists archived ones.
+- `forked_recipes`: the recipes with their cookbook and whether other
+  families can see it (`shared`), 50 at a time: `total` counts them all,
+  and `next` is the `offset` of the next page. `archived: true` lists
+  archived ones.
 
 ## Cookbooks
 
