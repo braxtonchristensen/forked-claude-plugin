@@ -25,7 +25,8 @@ its shopping day.
 5. When the person names a dish, put it on a night with `forked_add_to_plan`
    (a public recipe from another household is forked into the family's
    cookbook and the fork is planned; one forked before is reused). Use `replace` only when they asked to
-   take that night. When they say how many it's for ("double it", "for 10"),
+   take that night. A dish already on another night stays there too (a
+   second night that trip); to move it, take it off the other night. When they say how many it's for ("double it", "for 10"),
    pass `servings` or `scale`; to change a dinner already planned, use
    `forked_plan_servings`. Planning is the time to ask about or suggest
    making more or less of a dinner; set it only when someone says so. Never
@@ -33,7 +34,8 @@ its shopping day.
    stay as written.
 6. Record what someone in the household said about a suggestion with
    `forked_decide` (`accepted`, `rejected`, or `removed` to take it off the
-   plan). Never accept, reject or remove on your own judgment.
+   plan), with `night` when the dish is on more than one night. Never accept,
+   reject or remove on your own judgment.
 7. Finish with the week in a short list, one night per line, and anything
    that still needs a choice before the next shopping trip.
 

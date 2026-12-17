@@ -11,7 +11,7 @@
       "name": "forked",
       "source": "./",
       "description": "Plan the week's dinners, keep and fork recipes, and run the grocery lists in Forked, signed in as you.",
-      "version": "1.4.5",
+      "version": "1.4.6",
       "category": "productivity"
     }
   ]
