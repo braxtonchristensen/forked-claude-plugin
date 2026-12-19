@@ -58,7 +58,9 @@ pasted list), turn it into a CSV and send it with `forked_import_orders`:
 - Set `source` to the store's name.
 
 Afterwards `forked_grocery` shows the staples on the list; move one to
-another store with `forked_grocery_item` and `move_to_list`.
+another store with `forked_grocery_item` and `move_to_list`, or have one
+come back every so often (coffee every 2 weeks) with `cadence` `due` and
+`days`.
 
 ## Roles
 

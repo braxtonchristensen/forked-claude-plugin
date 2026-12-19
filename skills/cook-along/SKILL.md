@@ -14,7 +14,9 @@ description: Use when the person is cooking now and asks what's next, to walk th
    instead, one per dish, main first, then serving.
 3. Give one step at a time, short enough to read with messy hands. Mention a
    timer when the step has one, and what can be done while it runs. Move on
-   when the person says they're ready.
+   when the person says they're ready. When `nextTime` has a note for the
+   step (`at`), read it with the step; mention any note from last time
+   (`at` 0) before step 1.
 4. For a meal with several dishes, interleave the tracks so everything is
    ready together, and say which dish each step is for.
 5. When dinner's done, offer to record it with `forked_cook` and each
@@ -23,7 +25,12 @@ description: Use when the person is cooking now and asks what's next, to walk th
    that wasn't made with `dishes`.
 6. Change stars later with `forked_cook` and the recorded cook's `cook` id
    instead of a recipe.
-7. If the family stopped cooking or doesn't want the cook kept, end it with
+7. When someone says what they'd do differently ("pull it 2 minutes
+   early"), offer to pin it to that step for next time with `forked_cook`,
+   `recipe` (for a meal, the dish whose step it is) and `next_time` (the
+   step's words and the note, in their words). It never changes the recipe;
+   an empty note takes one off.
+8. If the family stopped cooking or doesn't want the cook kept, end it with
    `forked_cook_end`: nothing is recorded.
 
 If the person changed the recipe as they cooked ("used half the chili

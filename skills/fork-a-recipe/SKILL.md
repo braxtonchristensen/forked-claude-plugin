@@ -25,7 +25,13 @@ remembers where it came from.
   From a web page or a copycat, include its `url`, `isBasedOn` and `author`.
 - **What changed:** `forked_recipe_history` for where a recipe came from;
   add `changes: true` (or `from` and `to` versions) for what changed between
-  two versions.
+  two versions, or `original: true` on a fork for what it changed and what
+  its original changed since (since `upTo`, when the fork already took the
+  original's changes up to that version). Each of the original's changes says whether it
+  can come in (`ready`), clashes with the fork's own (`conflict`) or is
+  already there (`same`). Tell the family in plain words; they take the ones
+  they want on the fork's page. Never change the fork to match unless they
+  ask for that change.
 
 Before committing, show the person the change in a sentence or two (what
 goes in, what comes out). For a diet branch, list each ingredient you swapped

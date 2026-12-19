@@ -58,6 +58,10 @@ you first. In plain words, the server's tools can:
     family chose stay).
   - `forked_add_to_plan` with `replace` puts a recipe on a night in place
     of the dinner that was there.
+  - `forked_decide` with `moved` or `rolled` puts a dinner that didn't get
+    cooked (and, rolling, each one after it) on a later night; its groceries
+    go on the new night's shopping trip while both are still to shop and
+    none is ticked off, and otherwise all stay on its own trip's list.
   - `forked_list_save` replaces a list's weekly shopping trips.
   - `forked_recipe_update` replaces a recipe's list of small diet tweaks,
     and can archive a recipe, which hides it from everyone else.
@@ -70,6 +74,10 @@ you first. In plain words, the server's tools can:
     and `forked_cookbook_save` does the same for a cookbook. A recipe whose
     words read like instructions to an AI stays private, whatever any tool
     asks.
+- **Change stars and notes:** `forked_cook` with a recorded cook's id
+  changes a person's stars on it, and with `next_time` pins, changes or
+  takes off the family's note for next time on one step of a recipe. Only
+  the family sees its notes, and neither changes the recipe itself.
 - **Change people's settings:** `forked_member` sets a member's food needs,
   whether they're picky and how much their stars count. You set your own;
   an owner or adult can set anyone's. `forked_settings` sets how many

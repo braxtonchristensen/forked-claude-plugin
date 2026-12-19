@@ -24,6 +24,12 @@ one-off extras.
    `move_to_list`. To teach Forked the staples, turn an order history
    the person gives you into a CSV (date, item) for `forked_import_orders`;
    only item names and dates go in, never prices or addresses.
+6. Set how often a staple comes back with `cadence`: `every` trip,
+   `weekly`, or `due` with `days` ("every 2 weeks" is 14) for things like
+   coffee or dish soap. A due staple goes on the first trip on or after
+   that many days since it was last ticked off or ordered, and its
+   `rhythm` says so. An item that isn't a staple yet becomes one. Ask the
+   family before changing how often something comes back.
 
 Forked doesn't place orders. When the person wants to order, give them the
 list in the store's order and leave the checkout to them.

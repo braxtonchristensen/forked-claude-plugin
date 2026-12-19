@@ -26,7 +26,7 @@ its shopping day.
    (a public recipe from another household is forked into the family's
    cookbook and the fork is planned; one forked before is reused). Use `replace` only when they asked to
    take that night. A dish already on another night stays there too (a
-   second night that trip); to move it, take it off the other night. When they say how many it's for ("double it", "for 10"),
+   second night that trip); to move it, use `forked_decide` `moved`. When they say how many it's for ("double it", "for 10"),
    pass `servings` or `scale`; to change a dinner already planned, use
    `forked_plan_servings`. Planning is the time to ask about or suggest
    making more or less of a dinner; set it only when someone says so. Never
@@ -36,7 +36,16 @@ its shopping day.
    `forked_decide` (`accepted`, `rejected`, or `removed` to take it off the
    plan), with `night` when the dish is on more than one night. Never accept,
    reject or remove on your own judgment.
-7. Finish with the week in a short list, one night per line, and anything
+7. When a dinner didn't get cooked ("we skipped Tuesday"), move it with
+   `forked_decide`: `moved` with `to` for a later open night, or `rolled` to
+   move it and each dinner after it one night later (leftovers nights,
+   cooked dinners, a dinner cooking now and past nights stay put). Last
+   night's uncooked dinner is `lastNight` on `forked_week`. Put it on a
+   leftovers night only when someone picks that night. Tell them where each
+   dinner landed and what `moved` says about its groceries: they go on the
+   new night's list (`moved`), or stay on the list they were on because
+   they're bought (`bought`) or something of them is ticked off (`kept`).
+8. Finish with the week in a short list, one night per line, and anything
    that still needs a choice before the next shopping trip.
 
 Respect diet needs: if someone avoids an ingredient and the dinner has no
