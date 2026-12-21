@@ -44,16 +44,17 @@ you first. In plain words, the server's tools can:
     another cookbook or are archived).
   - `forked_list_save` can delete a grocery list other than the dinner list.
   - `forked_grocery_item` can remove an item from a shopping trip's list.
-  - `forked_decide` can reject or remove a planned dinner, which takes the
+  - `forked_decide` can reject or remove a planned item, which takes the
     unticked groceries only it needed off the list.
   - `forked_cook_end` drops a cook in progress without recording it.
 - **Replace or hide:**
   - `forked_plan_week` replaces the week's earlier suggestions (dinners the
     family chose stay).
-  - `forked_add_to_plan` with `replace` puts a recipe on a night in place
-    of the dinner that was there.
-  - `forked_decide` with `moved` or `rolled` puts a dinner that didn't get
-    cooked (and, rolling, each one after it) on a later night; its groceries
+  - `forked_add_to_plan` with `replace` puts a recipe on a day in place
+    of the item that was there (without it, it goes alongside).
+  - `forked_plan_servings` changes a planned item's amount, meal or label.
+  - `forked_decide` with `moved` or `rolled` puts an item that didn't get
+    cooked (and, rolling, each night's dinners after it) on a later day; its groceries
     go on the new night's shopping trip while both are still to shop and
     none is ticked off, and otherwise all stay on its own trip's list.
   - `forked_list_save` replaces a list's weekly shopping trips.

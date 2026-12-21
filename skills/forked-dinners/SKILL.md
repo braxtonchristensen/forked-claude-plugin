@@ -1,6 +1,6 @@
 ---
 name: forked-dinners
-description: Use when the person asks to plan dinners, pick tonight's meal, save or change a recipe, fork someone's recipe, record a cook or stars, or build the grocery list in Forked.
+description: Use when the person asks to plan dinners or other meals, pick tonight's meal, save or change a recipe, fork someone's recipe, record a cook or stars, or build the grocery list in Forked.
 ---
 
 # Dinners with Forked
@@ -23,8 +23,11 @@ look for another tool that does the same thing.
 
 1. Start with `forked_household` to see who you are, what your role can do
    and your household, then `forked_week` for the plan.
-2. To plan, prefer `forked_plan_week` (fills open nights from ranked
-   suggestions) and `forked_recipes` with `suggest: true` to explain picks.
+2. To plan, prefer `forked_plan_week` (gives each night with no dinner one
+   from ranked suggestions) and `forked_recipes` with `suggest: true` to
+   explain picks. A day can hold several things to cook (breakfast, lunch,
+   dinner, a snack, a batch for someone): add each with `forked_add_to_plan`,
+   never wrapped in a made-up meal.
    Respect each person's avoid list and the household's diet branches.
 3. Recipes are versioned. Change one with `forked_recipe_commit` (a new version) rather
    than a new recipe. Fork a recipe from another household with `forked_recipe_fork` to make it
