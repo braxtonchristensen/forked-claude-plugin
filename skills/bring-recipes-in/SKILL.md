@@ -53,9 +53,12 @@ Save one recipe at a time with `forked_recipe_save`, in the cookbook chosen:
 
 ## Where recipes come from
 
-- **App exports.** Paprika's `.paprikarecipes` is a zip of gzipped JSON;
-  Mealie, Tandoor and many others export schema.org JSON-LD; others export
-  CSV or text. Unpack and read it with your own tools, then map each
+- **Paprika.** Don't save a Paprika export one recipe at a time. Point the
+  person to the app: **New recipe**, then **Bring in a whole collection**,
+  which does the whole `.paprikarecipes` file at once and skips what they
+  already have. Only do it yourself if they want just a few of them.
+- **Other app exports.** Mealie, Tandoor and many others export schema.org
+  JSON-LD; others export CSV or text. Unpack and read it with your own tools, then map each
   recipe's fields. Photos stay behind: Forked doesn't take image files
   through the connector.
 - **Links.** Read the page with your own web tools and send its Recipe
