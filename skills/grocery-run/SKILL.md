@@ -31,5 +31,9 @@ one-off extras.
    `rhythm` says so. An item that isn't a staple yet becomes one. Ask the
    family before changing how often something comes back.
 
-Forked doesn't place orders. When the person wants to order, give them the
-list in the store's order and leave the checkout to them.
+Forked doesn't place orders. When the person wants to order and a grocery
+connector like Instacart is connected, offer to put what's left into its
+cart: read the list, search each item with its amount, show the picks and
+leave checkout to them. Never tick an item in Forked until it's in the cart
+or they say so. Without one, "Shop online" on the Grocery screen walks the
+list through the store's search, or give them the list.
