@@ -28,7 +28,7 @@ how much their stars count (`weight`, 0 to 5).
 
 ## Leftovers nights
 
-`forked_settings` with `leftoversNights` (0, 1 or 2; default 2). These are
+`forked_settings` with `leftoversNights` (0, 1 or 2; a new family has 0). These are
 nights with nothing to cook or buy, on the last night a shopping trip feeds.
 
 ## Lists and shopping days
