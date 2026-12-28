@@ -64,6 +64,10 @@ neighbors", "party").
    cook in meal order), and anything
    that still needs a choice before the next shopping trip.
 
+Later weeks, up to four from today: `week: "next"` or a date (YYYY-MM-DD)
+on `forked_week` and `forked_plan_week`. Planning one week leaves the others
+alone.
+
 Respect diet needs: if someone avoids an ingredient and the dinner has no
 branch for them, say so and offer to make one (`forked_recipe_fork` with
 `branch` and `free_of`, see the fork-a-recipe skill) or pick another dish.
