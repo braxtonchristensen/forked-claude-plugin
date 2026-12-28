@@ -19,7 +19,9 @@ one-off extras.
    `remove` anything from a trip; adding it again puts it back. `aisle` keeps
    an item in the aisle the family wants from now on.
 4. While shopping or unpacking, tick items with `check` (and `uncheck`). The
-   family sees ticks in the app right away.
+   family sees ticks in the app right away. The item has to be on that trip's
+   list. To buy something else instead, use `rename` with `name`; the recipe
+   stays as it is.
 5. Staples come from past orders. Move one to another store's list with
    `move_to_list`. To teach Forked the staples, turn an order history
    the person gives you into a CSV (date, item) for `forked_import_orders`;
