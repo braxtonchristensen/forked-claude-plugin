@@ -20,7 +20,9 @@ neighbors", "party").
 3. Fill nights with no dinner with `forked_plan_week`. It plans dinners
    only, keeps dinners someone already accepted, leaves leftovers nights
    without dinner, and never touches the day's other items. Use `shuffle` for a different
-   draw when the person doesn't like the first one.
+   draw when the person doesn't like the first one. When the family's own
+   dinners run out, it suggests other families' public ones (`from` names
+   whose): say so. Nothing is saved until someone accepts it.
 4. Explain picks from `forked_recipes` with `suggest: true`: its stars and
    reasons come from the family's own cooks, so quote them rather than
    inventing reasons. A pick that uses something already on the list and not
