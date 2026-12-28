@@ -66,10 +66,13 @@ you first. In plain words, the server's tools can:
   - `forked_recipe_update` replaces a recipe's list of small diet tweaks,
     and can archive a recipe, which hides it from everyone else.
 - **Publish and change who can see things:**
-  - `forked_recipe_save`, `forked_recipe_fork` and `forked_cookbook_save`
-    make recipes and cookbooks public by default, so any Forked family can
-    see and fork them. A recipe copied from someone else's page or book
-    starts private.
+  - `forked_recipe_save` and `forked_recipe_fork` make recipes public by
+    default, so any Forked family can see and fork them. A recipe copied from
+    someone else's page or book starts private, and your assistant is told
+    to keep one from a photo, a pasted or shared text or anyone else's words private
+    too.
+  - `forked_cookbook_save` makes a new cookbook private (family only) unless
+    asked to make it public.
   - `forked_recipe_update` switches a recipe between public and private,
     and `forked_cookbook_save` does the same for a cookbook. A recipe whose
     words read like instructions to an AI stays private, whatever any tool

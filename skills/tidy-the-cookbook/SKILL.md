@@ -21,7 +21,8 @@ cards). Every recipe lives in one. Only an owner or adult changes them.
 
 `forked_cookbook_save`:
 
-- No `cookbook`: make one with `name` (and `description`, `visibility`).
+- No `cookbook`: make one with `name` (and `description`, `visibility`). It's
+  family only unless you send `visibility: public`.
 - With `cookbook`: rename it or change `visibility`. A private cookbook
   keeps its recipes to the family, even recipes marked public.
 - `delete`: a cookbook with recipes needs `move_to` (another cookbook) or

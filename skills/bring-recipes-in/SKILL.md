@@ -24,10 +24,12 @@ plan, cook, rate and fork.
 4. Ask two things once, for the whole batch:
    - **Which cookbook.** `forked_cookbooks` lists them; make one with
      `forked_cookbook_save` if they want ("Grandma's cards").
-   - **Who can see them.** Forked saves recipes public (other families can
-     see and fork them) unless told otherwise. Family recipes are often
-     private. Pass `visibility` on every save as they choose. A recipe
-     copied from a site or book (`isBasedOn`) starts private on its own.
+   - **Who can see them.** Forked saves a recipe public (other families can
+     see and fork it) unless told otherwise. Send `private` for anything from
+     a photo, a pasted or shared text or anyone else's words, unless they ask
+     to share it; the family's own recipes can stay public. Pass `visibility`
+     on every save. A recipe copied from a site or book (`isBasedOn`) starts
+     private on its own, and so does a new cookbook.
 
 ## Saving
 

@@ -23,6 +23,8 @@ remembers where it came from.
   a branch made without changes shows as "not made yet" and feeds no one.
 - **Save a new recipe:** `forked_recipe_save` with a strict schema.org Recipe.
   From a web page or a copycat, include its `url`, `isBasedOn` and `author`.
+  From a photo, a pasted or shared text or anyone else's words, send
+  `visibility: private` unless they ask to share it.
 - **What changed:** `forked_recipe_history` for where a recipe came from;
   add `changes: true` (or `from` and `to` versions) for what changed between
   two versions, or `original: true` on a fork for what it changed and what
